@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.5 - Orc Tribes
+
+- Added the `Etesia: Orc Tribes` actor compendium for Northern Etesia and wilderness encounters.
+- Added Orc War-Chieftain, Bone-Speaker Shaman, Ironhide, and Ashbow Hunter combatants designed for reinforced level-8 play.
+- Added Orc Villager and Orc Child community actors; the child is explicitly noncombatant and escape-oriented.
+- Added coordinated warband mechanics including Relentless Endurance, Command the Line, Interpose, Binding Totem, Blood Mending, Pinning Shot, and morale/difficulty guidance.
+- Added `docs/creatures/orc-tribes.md` with encounter formations, tactics, and scaling guidance.
+
 ## 0.1.4 - Keywell Portraits and Actor Corrections
 
 - Added packaged portraits for all seven Keywell Hag Encounter actors and their prototype tokens.
