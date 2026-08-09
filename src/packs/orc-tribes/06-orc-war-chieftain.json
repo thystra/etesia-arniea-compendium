@@ -2,7 +2,7 @@
   "_id": "52b46c7f6db2d4b3",
   "name": "Orc War-Chieftain",
   "type": "npc",
-  "img": "icons/creatures/humanoids/orc-berserker-green.webp",
+  "img": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-war-chieftain.webp",
   "system": {
     "abilities": {
       "str": {
@@ -162,7 +162,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "icons/creatures/humanoids/orc-berserker-green.webp",
+      "src": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-war-chieftain.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

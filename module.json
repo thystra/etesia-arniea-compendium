@@ -2,7 +2,7 @@
   "id": "etesia-arniea-compendium",
   "title": "Etesia–Arniea Campaign Compendium",
   "description": "Personal-use Etesia and Arniea campaign actors, items, journals, handouts, and world-transfer packs for Foundry VTT V14 and D&D5e 2024 rules.",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "authors": [
     {
       "name": "Alan",
@@ -48,7 +48,14 @@
       "label": "Etesia Items",
       "path": "packs/etesia-items",
       "type": "Item",
-      "system": "dnd5e"
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "consumable"
+          ]
+        }
+      }
     },
     {
       "name": "etesia-journals",

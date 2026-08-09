@@ -2,7 +2,7 @@
   "_id": "46d5d6a26af45746",
   "name": "Orc Villager",
   "type": "npc",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-villager.webp",
   "system": {
     "abilities": {
       "str": {
@@ -162,7 +162,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "icons/svg/mystery-man.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-villager.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

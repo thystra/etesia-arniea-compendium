@@ -1,0 +1,94 @@
+{
+  "_id": "d4573d14793cfca4",
+  "name": "Stonevale Reserve",
+  "type": "consumable",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/stonevale-reserve.webp",
+  "system": {
+    "description": {
+      "value": "<h2>Stonevale Reserve</h2><p>A cellar-selected reserve wine with mature fruit and oak. The listed price is for one generous glass, not a bottle.</p><p><strong>Typical inn tier:</strong> Gold. <strong>Suggested price:</strong> 1 gp per serving.</p><p><strong>Merchant handling:</strong> This is a mundane one-serving Consumable. It has 0 configured weight for easy tavern purchasing and does not grant an automatic mechanical buff or penalty. Reduce quantity or remove the item when consumed.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Etesia Campaign",
+      "rules": "2024",
+      "revision": 1,
+      "license": "Homebrew - Personal Campaign",
+      "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "unidentified": {
+      "name": "",
+      "description": ""
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": "",
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": "",
+      "autoDestroy": true
+    },
+    "activities": {},
+    "identifier": "stonevale-reserve"
+  },
+  "effects": [],
+  "flags": {
+    "etesia-arniea-compendium": {
+      "innkeeperFare": true,
+      "innTier": "gold",
+      "fareCategory": "wine",
+      "serving": "single",
+      "weightPolicy": "zero-for-merchant-use"
+    }
+  },
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1786226400000,
+    "modifiedTime": 1786226400000,
+    "lastModifiedBy": "innfarebuild",
+    "exportSource": null
+  },
+  "_key": "!items!d4573d14793cfca4"
+}

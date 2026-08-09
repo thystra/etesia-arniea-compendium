@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.6 - Orc War Beasts and Innkeeper Fare
+
+- Added five Etesian orc-associated combat creatures: Etesian War Hound, Etesian War Worg, Stonehorn War Ram, Orc Great Bear, and Orc-Bred Giant Boar.
+- Added packaged portraits for the six existing Orc Tribes actors plus all five new war-beast actors.
+- Added 24 illustrated innkeeper fare items covering Wooden, Bronze, Silver, and Gold establishments.
+- Added foods, ales, wines, and liquors as D&D5e Consumable / Food items with zero configured weight and suggested per-serving prices.
+- Added Goblin Piss Ale as a popular Bronze-tier ale that can also appear in better establishments.
+- Added `docs/items/innkeeper-fare.md` and expanded `docs/creatures/orc-tribes.md` with war-beast ecology and encounter guidance.
+
 ## 0.1.5 - Orc Tribes
 
 - Added the `Etesia: Orc Tribes` actor compendium for Northern Etesia and wilderness encounters.

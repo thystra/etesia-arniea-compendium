@@ -2,7 +2,7 @@
   "_id": "4da348c055438be4",
   "name": "Orc Bone-Speaker Shaman",
   "type": "npc",
-  "img": "icons/creatures/humanoids/orc-mask-green.webp",
+  "img": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-bone-speaker-shaman.webp",
   "system": {
     "abilities": {
       "str": {
@@ -162,7 +162,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "icons/creatures/humanoids/orc-mask-green.webp",
+      "src": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-bone-speaker-shaman.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

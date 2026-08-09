@@ -2,7 +2,7 @@
 
 <!-- docs/creatures/orc-tribes.md -->
 
-Module version: **0.1.5**
+Module version: **0.1.6**
 
 ## Purpose
 
@@ -87,3 +87,33 @@ If the party is erasing the formation too quickly:
 - and use the Bone-Speaker's control before direct damage.
 
 <!-- EOF: docs/creatures/orc-tribes.md -->
+
+## Etesian tamed and war beasts
+
+Orc settlements in Northern Etesia use animals as guards, hunting partners, pack stock, mounts, livestock, and battlefield assets. Not every clan has every creature, and the relationship varies by species.
+
+- **Etesian War Hound (CR 2):** common guard and hunting dog; Medium, AC 15, 42 HP. Hamstring and Drag Down make packs tactically relevant without extreme damage.
+- **Etesian War Worg (CR 3):** Large intelligent clan ally; AC 16, 63 HP. Worgs are treated more like semi-independent clan members than livestock.
+- **Stonehorn War Ram (CR 3):** Large mountain mount and line-breaker; AC 15, 85 HP. Sure-footed and dangerous on a 20-foot charge.
+- **Orc Great Bear (CR 4):** Large prestige guardian; AC 16, 105 HP. Rare, difficult to train, and usually associated with a powerful household or specialist handler.
+- **Orc-Bred Giant Boar (CR 3):** Large livestock-derived shock animal; AC 15, 76 HP. Particularly effective as a charge mount or released against a disordered line.
+
+### Typical availability
+
+- War Hounds: common in established settlements.
+- War Worgs: uncommon but normal among strong clans or dedicated scouts.
+- Stonehorns: commoner in mountain and highland clans.
+- Giant Boars: regional livestock, with only selected animals trained for war.
+- Great Bears: rare prestige animals.
+
+### Encounter combinations
+
+For level-8 parties, use these beasts as force multipliers rather than replacing the orc roles:
+
+- **Hunter screen:** 1 Ashbow Hunter + 2 War Hounds.
+- **Worg patrol:** 1 Ironhide or Ashbow Hunter + 2 War Worgs.
+- **Mounted line:** 1 Ironhide + 1 Stonehorn, supported by an Ashbow.
+- **Chieftain's hall:** Chieftain + Great Bear + Shaman.
+- **Shock defense:** 1 Giant Boar + 1 Ironhide + 1-2 Ashbows.
+
+A higher-tier beast can withdraw, break morale, protect a handler, or defend young rather than fighting automatically to the death.

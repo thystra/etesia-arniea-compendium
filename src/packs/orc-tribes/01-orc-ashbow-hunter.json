@@ -2,7 +2,7 @@
   "_id": "58607f8c88916dfa",
   "name": "Orc Ashbow Hunter",
   "type": "npc",
-  "img": "icons/creatures/humanoids/orc-brown.webp",
+  "img": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-ashbow-hunter.webp",
   "system": {
     "abilities": {
       "str": {
@@ -162,7 +162,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "icons/creatures/humanoids/orc-brown.webp",
+      "src": "modules/etesia-arniea-compendium/assets/actors/orc-tribes/orc-ashbow-hunter.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,
