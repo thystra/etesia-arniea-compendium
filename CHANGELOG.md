@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.7 - Olm Taesi
+
+- Added 24 named NPCs, 12 reusable civilian actors and 9 frontier watch actors with individual biographies and token art.
+- Added martial and magical watch roles with rollable attacks, saves and cleric spell items.
+- Added 12 player-facing shop-sign journals and original illustrated hanging signs.
+- Added encounter guidance and a portrait replacement workflow.
+
+
 ## 0.1.6 - Orc War Beasts and Innkeeper Fare
 
 - Added five Etesian orc-associated combat creatures: Etesian War Hound, Etesian War Worg, Stonehorn War Ram, Orc Great Bear, and Orc-Bred Giant Boar.

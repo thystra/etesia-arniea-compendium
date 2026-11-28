@@ -2,7 +2,7 @@
   "id": "etesia-arniea-compendium",
   "title": "Etesia–Arniea Campaign Compendium",
   "description": "Personal-use Etesia and Arniea campaign actors, items, journals, handouts, and world-transfer packs for Foundry VTT V14 and D&D5e 2024 rules.",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "authors": [
     {
       "name": "Alan",
@@ -119,6 +119,35 @@
             "npc"
           ]
         }
+      }
+    },
+    {
+      "name": "olm-taesi-actors",
+      "label": "Etesia: Olm Taesi — Actors",
+      "path": "packs/olm-taesi-actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {
+        "dnd5e": {
+          "sourceBook": "Etesia Campaign",
+          "types": [
+            "npc"
+          ]
+        }
+      }
+    },
+    {
+      "name": "olm-taesi-signs",
+      "label": "Etesia: Olm Taesi — Shop Signs",
+      "path": "packs/olm-taesi-signs",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
       }
     }
   ],

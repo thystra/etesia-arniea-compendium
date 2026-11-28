@@ -1,0 +1,72 @@
+{
+  "_id": "0a17006c00000000",
+  "name": "The Quiet Needle",
+  "pages": [
+    {
+      "_id": "0a17006c00010000",
+      "name": "The Quiet Needle",
+      "type": "image",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Quiet Needle — Sella Thorn. Tailoring and leatherwork."
+      },
+      "text": {
+        "format": 1,
+        "content": "",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/etesia-arniea-compendium/assets/handouts/olm-taesi/the-quiet-needle.svg",
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "12.331",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1785020000000,
+        "modifiedTime": 1785020000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!0a17006c00000000.0a17006c00010000"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "etesia-arniea-compendium": {
+      "tags": [
+        "olm-taesi",
+        "sign",
+        "player-facing"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "dnd5e",
+    "systemVersion": "3.3.1",
+    "createdTime": 1785020000000,
+    "modifiedTime": 1785020000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!0a17006c00000000"
+}
