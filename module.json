@@ -2,7 +2,7 @@
   "id": "etesia-arniea-compendium",
   "title": "Etesia–Arniea Campaign Compendium",
   "description": "Personal-use Etesia and Arniea campaign actors, items, journals, handouts, and world-transfer packs for Foundry VTT V14 and D&D5e 2024 rules.",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "authors": [
     {
       "name": "Alan",
@@ -11,7 +11,7 @@
   ],
   "url": "https://github.com/thystra/etesia-arniea-compendium",
   "manifest": "https://github.com/thystra/etesia-arniea-compendium/releases/latest/download/module.json",
-  "download": "https://github.com/thystra/etesia-arniea-compendium/releases/download/v0.1.0/etesia-arniea-compendium-v0.1.0.zip",
+  "download": "https://github.com/thystra/etesia-arniea-compendium/releases/download/v0.1.8/etesia-arniea-compendium-v0.1.8.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
@@ -156,5 +156,73 @@
       "rulesVersion": "2024",
       "initialRelease": true
     }
-  }
+  },
+  "packFolders": [
+    {
+      "name": "Etesia–Arniea Campaign Compendium",
+      "color": "#85724e",
+      "sorting": "a",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Etesia",
+          "color": "#7c8868",
+          "sorting": "a",
+          "packs": [],
+          "folders": [
+            {
+              "name": "Olm Taesi",
+              "color": "#8b7459",
+              "sorting": "a",
+              "packs": [
+                "olm-taesi-actors",
+                "olm-taesi-signs"
+              ],
+              "folders": []
+            },
+            {
+              "name": "Keywell Hag Encounter",
+              "color": "#77677c",
+              "sorting": "a",
+              "packs": [
+                "keywell-hag-actors"
+              ],
+              "folders": []
+            },
+            {
+              "name": "Creatures & Factions",
+              "color": "#84685b",
+              "sorting": "a",
+              "packs": [
+                "etesia-actors",
+                "orc-tribes"
+              ],
+              "folders": []
+            },
+            {
+              "name": "Equipment & Lore",
+              "color": "#627987",
+              "sorting": "a",
+              "packs": [
+                "etesia-items",
+                "etesia-journals"
+              ],
+              "folders": []
+            }
+          ]
+        },
+        {
+          "name": "World Transfer",
+          "color": "#737373",
+          "sorting": "a",
+          "packs": [
+            "transfer-actors",
+            "transfer-items",
+            "transfer-journals"
+          ],
+          "folders": []
+        }
+      ]
+    }
+  ]
 }

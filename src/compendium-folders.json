@@ -1,0 +1,96 @@
+{
+  "etesia-actors": [
+    [
+      "Shining Star Protectorate",
+      "^(ssp-|mage-mk-|vicar-|lady-amara-)"
+    ],
+    [
+      "War Golems & Constructs",
+      "^(war-golem-|spider-defense-)"
+    ],
+    [
+      "Other Named NPCs",
+      "^harald$"
+    ]
+  ],
+  "etesia-items": [
+    [
+      "Innkeeper Fare",
+      "^innkeeper-"
+    ],
+    [
+      "Resurrection Diamonds",
+      "^resurrection-"
+    ],
+    [
+      "Weapons & Military Equipment",
+      "^(shatter-grenade(?:-launcher)?|silver-fang|skyefyre)$"
+    ],
+    [
+      "Magical Artifacts",
+      "^(manacles-of-misfortune|peacebond|sentinel-statue|soul-stone)$"
+    ]
+  ],
+  "etesia-journals": [
+    [
+      "Module & Canon Guides",
+      "^00-"
+    ],
+    [
+      "Geography, Factions & Orders",
+      "^(etesia-gazetteer-|faction-|order-)"
+    ],
+    [
+      "GM Reference",
+      "^gm-"
+    ],
+    [
+      "Player Handouts",
+      "^handout-"
+    ]
+  ],
+  "orc-tribes": [
+    [
+      "Warriors & Shamans",
+      "^0[1246]-"
+    ],
+    [
+      "Civilians",
+      "^0[35]-"
+    ],
+    [
+      "War Beasts",
+      "^(0[789]|1[01])-"
+    ]
+  ],
+  "olm-taesi-actors": [
+    [
+      "Town Leadership",
+      "^0[134]-"
+    ],
+    [
+      "Merchants & Craftsmen",
+      "^(02|05|06|07|17|18|19|20|21|22)-"
+    ],
+    [
+      "Other Named NPCs",
+      "^(08|15|16|23|24)-"
+    ],
+    [
+      "The Grey Company",
+      "^1[1-4]-"
+    ],
+    [
+      "SSP & Mercenaries",
+      "^(09|10)-"
+    ],
+    [
+      "Villagers",
+      "^(2[5-9]|3[0-6])-"
+    ],
+    [
+      "Town Watch",
+      "^(3[7-9]|4[0-5])-"
+    ]
+  ]
+}
