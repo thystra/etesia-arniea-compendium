@@ -1,0 +1,108 @@
+{
+  "_id": "c2dabc4a5662668a",
+  "name": "Meat Stick",
+  "type": "consumable",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/posters/innkeeper-breakfast-meat-stick.svg",
+  "system": {
+    "description": {
+      "value": "<h2>Meat Stick</h2><p><em>Meat. Stick. Questions cost extra.</em></p><p>A grilled skewer of inexpensive seasoned meat.</p><p><strong>Serving:</strong> One serving. Base price is stored in the item price field; merchants set local adjustments. No automatic mechanical bonus, penalty, rest or spell effect.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Etesia Campaign",
+      "rules": "2024",
+      "revision": 2,
+      "license": "Homebrew - Personal Campaign",
+      "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 3,
+      "denomination": "cp"
+    },
+    "rarity": "",
+    "identified": true,
+    "unidentified": {
+      "name": "",
+      "description": ""
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": "",
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": "",
+      "autoDestroy": true
+    },
+    "activities": {},
+    "identifier": "meat-stick",
+    "container": null
+  },
+  "effects": [],
+  "flags": {
+    "etesia-arniea-compendium": {
+      "innkeeperFare": true,
+      "innTier": "bronze",
+      "fareCategory": "food",
+      "menuCategory": "breakfast",
+      "menuTier": "commoner",
+      "mealPeriods": [
+        "breakfast"
+      ],
+      "serving": "single",
+      "weightPolicy": "zero-for-merchant-use",
+      "priceSource": "menu"
+    },
+    "item-piles": {
+      "item": {
+        "isService": true,
+        "cantBeSoldToMerchants": true,
+        "customCategory": "Breakfast"
+      }
+    }
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!c2dabc4a5662668a"
+}

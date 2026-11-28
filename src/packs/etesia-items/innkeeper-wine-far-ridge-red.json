@@ -1,0 +1,106 @@
+{
+  "_id": "ea6d4ead794e6e6d",
+  "name": "Far Ridge Red",
+  "type": "consumable",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/posters/innkeeper-wine-far-ridge-red.svg",
+  "system": {
+    "description": {
+      "value": "<h2>Far Ridge Red</h2><p><em>A taste of the hills, without the climb.</em></p><p>A rustic red wine.</p><p><strong>Serving:</strong> One glass. Base price is stored in the item price field; merchants set local adjustments. No automatic mechanical bonus, penalty, rest or spell effect.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Etesia Campaign",
+      "rules": "2024",
+      "revision": 2,
+      "license": "Homebrew - Personal Campaign",
+      "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "sp"
+    },
+    "rarity": "",
+    "identified": true,
+    "unidentified": {
+      "name": "",
+      "description": ""
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": "",
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": "",
+      "autoDestroy": true
+    },
+    "activities": {},
+    "identifier": "far-ridge-red",
+    "container": null
+  },
+  "effects": [],
+  "flags": {
+    "etesia-arniea-compendium": {
+      "innkeeperFare": true,
+      "innTier": "silver",
+      "fareCategory": "wine",
+      "menuCategory": "wine",
+      "menuTier": null,
+      "mealPeriods": [],
+      "serving": "single",
+      "weightPolicy": "zero-for-merchant-use",
+      "priceSource": "menu"
+    },
+    "item-piles": {
+      "item": {
+        "isService": true,
+        "cantBeSoldToMerchants": true,
+        "customCategory": "Wines & Mead"
+      }
+    }
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!ea6d4ead794e6e6d"
+}

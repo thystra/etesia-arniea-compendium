@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.10 - Tavern catalog and lodging
+
+- Added 101 individually priced consumables and updated Goblin Piss Ale to 1 cp while preserving its ID.
+- Added 102 separate price-free illustrated SVG advertisements and Item Piles service defaults.
+- Organized the expanded catalog into eight native subfolders under Innkeeper Fare; existing folder IDs are preserved.
+- Added the screenshot menu, additional Wayward Lantern meals and drinks, and six lodging options; no automatic mechanical effects or merchant-specific markups.
+- Documented stock, serving units and review requirements in docs/items/expanded-tavern-catalog.md.
+
+
 ## 0.1.9 - Frontier caster and ammunition refinements
 
 - Mother Dravha is now a community shaman with healing, ancestral and terrain-control spells.
