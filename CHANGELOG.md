@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.8 - Compendium organization
+
+- Grouped all existing packs in a native Foundry compendium directory hierarchy, including both Olm Taesi packs under one location.
+- Added native document folders for the five larger packs; retained existing pack names, document IDs, ownership and mechanics.
+- Added deterministic folder IDs and source validation for complete, unambiguous folder assignments.
+
+
 ## 0.1.7 - Olm Taesi
 
 - Added 24 named NPCs, 12 reusable civilian actors and 9 frontier watch actors with individual biographies and token art.

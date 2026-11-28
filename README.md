@@ -15,6 +15,10 @@ The NPC mechanics that were not specified in the campaign sources are original *
 
 Two new packs contain 45 NPC actors and 12 player-facing shop signs. See `docs/encounters/olm-taesi.md` for usage and playtest guidance.
 
+## Compendium organization (0.1.8)
+
+The module provides a native pack hierarchy and document-level folders. See `docs/COMPENDIUM-ORGANIZATION.md` for the hierarchy, existing-world considerations, and how to classify future additions.
+
 ## Installation
 
 Install the release manifest from:

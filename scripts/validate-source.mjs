@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { planFolders } from "./compendium-folders.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "module.json"), "utf8"));
 if (manifest.compatibility?.verified !== "14") throw new Error("Foundry verified version must be 14");
@@ -57,3 +58,8 @@ if (missingImages.length) {
 console.log(`Validated ${checkedImages} module-local image references.`);
 
 console.log(`Validated ${manifest.packs.length} packs and ${ids.size} top-level documents.`);
+
+const folderPlans = planFolders(root, manifest);
+let folderCount=0, organizedCount=0;
+for(const plan of folderPlans.values()){folderCount+=plan.folders.length;organizedCount+=plan.assignments.size;}
+console.log(`Validated ${folderCount} native document folders covering ${organizedCount} documents and all pack folder assignments.`);
