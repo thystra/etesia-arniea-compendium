@@ -118,3 +118,7 @@ Individual original SVG woodcut-style advertisements are shipped with each catal
 ## Local review
 
 Run npm run validate and npm run build -- --version=0.1.10. In Foundry V14, check the nested Innkeeper Fare folders, image rendering, merchant price modifiers, and service checkout (including no inventory transfer and accurate coin deductions) in the installed Item Piles version. Imported old merchant stock must be refreshed manually. No module dependency or world migration is introduced.
+
+## Merchant display naming (v0.1.11)
+
+Item Piles sorts by item name. Compendium documents therefore use `Food, Breakfast, <name>`, `Food, Lunch, <name>`, `Food, Dinner, <name>`, `Food, Snack, <name>`, `Food, Dessert, <name>`, `Ale, <name>`, `Cider, <name>`, `Wine, <name>`, `Liquor, <name>`, `Drink, <name>` or `Room, <type>`. Repeated trailing category words (Ale, Cider, Wine, Room) are omitted where appropriate. The menu tables and poster artwork retain the original product titles; base prices and all other item data are unchanged. Stockpot Stew/Soup is listed under Lunch, but remains suitable for dinner. Already imported merchant copies must be renamed or refreshed manually; no world migration is performed.

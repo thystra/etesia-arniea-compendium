@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.11 - Merchant display names
+
+- Prefix all 125 innkeeper consumable names with their merchant display category for alphabetical Item Piles sorting.
+- Group meals by Breakfast, Lunch, Dinner, Snack or Dessert; group drinks by Ale, Cider, Wine, Liquor or Drink; group accommodations under Room.
+- Preserve all document IDs, filenames, identifiers, descriptions, prices, artwork, folder assignments and merchant flags. Existing imported world items require a manual name refresh.
+
+
 ## 0.1.10 - Tavern catalog and lodging
 
 - Added 101 individually priced consumables and updated Goblin Piss Ale to 1 cp while preserving its ID.
