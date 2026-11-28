@@ -11,6 +11,10 @@ A personal-use Foundry VTT V14 module for Alan's parallel Etesia and Arniea D&D5
 
 The NPC mechanics that were not specified in the campaign sources are original **provisional playtest designs**. They deliberately mix attack rolls of at least +5 with saving-throw pressure for a level-8 party. They should be adjusted after actual table play.
 
+## Olm Taesi (0.1.7)
+
+Two new packs contain 45 NPC actors and 12 player-facing shop signs. See `docs/encounters/olm-taesi.md` for usage and playtest guidance.
+
 ## Installation
 
 Install the release manifest from:

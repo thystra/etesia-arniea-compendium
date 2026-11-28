@@ -21,7 +21,7 @@ const packs = [
   ["etesia-actors", "Actor"], ["etesia-items", "Item"], ["etesia-journals", "JournalEntry"],
   ["transfer-actors", "Actor"], ["transfer-items", "Item"], ["transfer-journals", "JournalEntry"],
   ["keywell-hag-actors", "Actor"],
-  ["orc-tribes", "Actor"]
+  ["orc-tribes", "Actor"], ["olm-taesi-actors", "Actor"], ["olm-taesi-signs", "JournalEntry"]
 ];
 await fs.mkdir(path.join(outRoot, "packs"), { recursive: true });
 for (const [name] of packs) {
