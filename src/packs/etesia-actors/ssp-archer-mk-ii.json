@@ -505,7 +505,126 @@
         "weaponType": "natural",
         "baseItem": "",
         "properties": [],
-        "proficient": false
+        "proficient": false,
+        "activities": {
+          "28fdcc01ae493eba": {
+            "_id": "28fdcc01ae493eba",
+            "type": "attack",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": false
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "material",
+                  "target": "c7bce2267af00320",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": false
+            },
+            "description": {
+              "chatFlavor": "Longbow"
+            },
+            "duration": {
+              "concentration": false,
+              "value": "",
+              "units": "inst",
+              "special": "",
+              "override": false
+            },
+            "effects": [],
+            "range": {
+              "value": 150,
+              "units": "ft",
+              "special": "",
+              "override": false
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft"
+              },
+              "affects": {
+                "count": "1",
+                "type": "creature",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": false
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "sort": 0,
+            "name": "Longbow",
+            "img": "",
+            "appliedEffects": [],
+            "enchant": {},
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            },
+            "attack": {
+              "ability": "",
+              "bonus": "7",
+              "critical": {
+                "threshold": null
+              },
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "critical": {
+                "bonus": ""
+              },
+              "includeBase": false,
+              "parts": [
+                {
+                  "number": 1,
+                  "denomination": 8,
+                  "bonus": "4",
+                  "types": [
+                    "piercing"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
       },
       "effects": [],
       "folder": null,
@@ -744,6 +863,140 @@
         "exportSource": null
       },
       "_key": "!actors.items!c7bce2267ae1092c.7a92faf3fec59a04"
+    },
+    {
+      "_id": "c7bce2267af00321",
+      "_key": "!actors.items!c7bce2267ae1092c.c7bce2267af00321",
+      "name": "Quiver",
+      "type": "container",
+      "img": "icons/containers/ammunition/arrows-quiver-black.webp",
+      "system": {
+        "source": {
+          "custom": "Etesia Campaign",
+          "book": "",
+          "page": "",
+          "license": "",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "properties": [],
+        "description": {
+          "value": "<p>Holds up to 20 arrows.</p>",
+          "chat": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "price": {
+          "value": 1,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "capacity": {
+          "count": 20
+        },
+        "currency": {
+          "pp": 0,
+          "gp": 0,
+          "ep": 0,
+          "sp": 0,
+          "cp": 0
+        },
+        "identifier": "quiver"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 10000,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "c7bce2267af00320",
+      "_key": "!actors.items!c7bce2267ae1092c.c7bce2267af00320",
+      "name": "Arrows",
+      "type": "consumable",
+      "img": "icons/weapons/ammunition/arrows-broadhead-white.webp",
+      "system": {
+        "source": {
+          "custom": "Etesia Campaign",
+          "book": "",
+          "page": "",
+          "license": "",
+          "revision": 1,
+          "rules": "2024"
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "properties": [],
+        "description": {
+          "value": "<p>Twenty ordinary arrows carried in a quiver.</p>",
+          "chat": ""
+        },
+        "container": "c7bce2267af00321",
+        "quantity": 20,
+        "price": {
+          "value": 0.05,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0.05,
+          "units": "lb"
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": false
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "magicalBonus": null,
+        "activities": {},
+        "identifier": "arrows"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 20000,
+      "ownership": {
+        "default": 0
+      }
     }
   ],
   "effects": [],

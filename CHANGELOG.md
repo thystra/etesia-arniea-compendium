@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.9 - Frontier caster and ammunition refinements
+
+- Mother Dravha is now a community shaman with healing, ancestral and terrain-control spells.
+- Added damage cantrips, Guiding Bolt, Command, Entangle and Spike Growth to appropriate watch casters; spell activities use limited daily charges where applicable.
+- Added 20 arrows and a quiver to six existing bow users, with explicit material consumption on their ordinary ranged attack activities.
+- Removed stale Keywell encounter references from three Olm Taesi clerics while preserving Brother Anselm's DC 15 correction.
+- No pack IDs, folder assignments or existing actor IDs changed. Secondary conditions and movement damage remain GM-adjudicated.
+
+
 ## 0.1.8 - Compendium organization
 
 - Grouped all existing packs in a native Foundry compendium directory hierarchy, including both Olm Taesi packs under one location.
