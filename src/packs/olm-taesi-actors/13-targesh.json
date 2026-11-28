@@ -294,7 +294,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "material",
+                  "target": "0a17000d00f00320",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -439,6 +449,138 @@
         "default": 0
       },
       "_key": "!actors.items!0a17000d00000000.0a17000d00020000"
+    },
+    {
+      "_id": "0a17000d00f00321",
+      "_key": "!actors.items!0a17000d00000000.0a17000d00f00321",
+      "name": "Quiver",
+      "type": "container",
+      "img": "icons/containers/ammunition/arrows-quiver-black.webp",
+      "system": {
+        "source": {
+          "custom": "Etesia Campaign",
+          "rules": "2024",
+          "revision": 1,
+          "license": "Homebrew - Personal Campaign",
+          "book": ""
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "properties": [],
+        "description": {
+          "value": "<p>Holds up to 20 arrows.</p>",
+          "chat": ""
+        },
+        "container": null,
+        "quantity": 1,
+        "price": {
+          "value": 1,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 1,
+          "units": "lb"
+        },
+        "capacity": {
+          "count": 20
+        },
+        "currency": {
+          "pp": 0,
+          "gp": 0,
+          "ep": 0,
+          "sp": 0,
+          "cp": 0
+        },
+        "identifier": "quiver"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 30000,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "0a17000d00f00320",
+      "_key": "!actors.items!0a17000d00000000.0a17000d00f00320",
+      "name": "Arrows",
+      "type": "consumable",
+      "img": "icons/weapons/ammunition/arrows-broadhead-white.webp",
+      "system": {
+        "source": {
+          "custom": "Etesia Campaign",
+          "rules": "2024",
+          "revision": 1,
+          "license": "Homebrew - Personal Campaign",
+          "book": ""
+        },
+        "identified": true,
+        "unidentified": {
+          "description": ""
+        },
+        "rarity": "",
+        "attunement": "",
+        "attuned": false,
+        "equipped": true,
+        "properties": [],
+        "description": {
+          "value": "<p>Twenty ordinary arrows carried in a quiver.</p>",
+          "chat": ""
+        },
+        "container": "0a17000d00f00321",
+        "quantity": 20,
+        "price": {
+          "value": 0.05,
+          "denomination": "gp"
+        },
+        "weight": {
+          "value": 0.05,
+          "units": "lb"
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": false
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "magicalBonus": null,
+        "activities": {},
+        "identifier": "arrows"
+      },
+      "effects": [],
+      "flags": {},
+      "sort": 40000,
+      "ownership": {
+        "default": 0
+      }
     }
   ],
   "effects": [],

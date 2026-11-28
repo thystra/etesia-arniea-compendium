@@ -506,7 +506,7 @@
       "img": "icons/magic/holy/projectiles-blades-salvo-yellow.webp",
       "system": {
         "description": {
-          "value": "<p><strong>At Will; Action; 60 feet.</strong> One creature makes a DC 15 Dexterity saving throw, taking 2d8 Radiant damage on a failure. Brother Anselm uses this only when healing or civilian protection is not required.</p>",
+          "value": "<p>At will. Action, 60 ft. A visible creature makes a DC 15 Dexterity save or takes 2d8 radiant damage. Half and three-quarters cover do not help this save.</p>",
           "chat": ""
         },
         "source": {
@@ -664,7 +664,7 @@
       "img": "icons/magic/life/heart-cross-strong-purple-orange.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Bonus Action, 60 feet.</strong> One creature regains 2d4 + 4 hit points. Brother Anselm normally uses the first use on Edric during round one. Expended uses return at dawn.</p>",
+          "value": "<p>Bonus action, 60 ft. One visible creature regains 2d4 + 4 HP. 3/day.</p>",
           "chat": ""
         },
         "source": {
@@ -709,7 +709,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -809,7 +819,7 @@
       "img": "icons/magic/life/heart-hand-gold-green.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Action, Touch.</strong> One creature regains 2d8 + 4 hit points. Expended uses return at dawn.</p>",
+          "value": "<p>Action, touch. One creature regains 2d8 + 4 HP. 2/day.</p>",
           "chat": ""
         },
         "source": {
@@ -854,7 +864,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -954,7 +974,7 @@
       "img": "icons/magic/holy/barrier-shield-winged-cross.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Action, 30 feet; 8 hours.</strong> Up to three creatures increase their current and maximum hit points by 5. Brother Anselm often uses this on Zari, Zyphyr, and AIDAN before entering a known danger. The use returns at dawn.</p>",
+          "value": "<p>Action, 30 ft; 8 hours. Up to three creatures gain 5 current and maximum HP. 1/day.</p>",
           "chat": ""
         },
         "source": {
@@ -999,7 +1019,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -1082,7 +1112,7 @@
       "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Action; Concentration, up to 1 minute.</strong> Up to three creatures add 1d4 to attack rolls and saving throws. Brother Anselm normally waits until Edric and Mara are moving toward safety unless the party is in immediate danger. The use returns at dawn.</p>",
+          "value": "<p>Action; concentration, up to 1 minute. Up to three creatures within 30 ft add 1d4 to attack rolls and saving throws. 1/day.</p>",
           "chat": ""
         },
         "source": {
@@ -1129,7 +1159,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -1212,7 +1252,7 @@
       "img": "icons/magic/life/cross-area-circle-green-white.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Bonus Action, Touch.</strong> End the Blinded, Deafened, Paralyzed, or Poisoned condition on one creature. This does not remove Edric's Borrowed Time. The use returns at dawn.</p>",
+          "value": "<p>Bonus action, touch. End one of Blinded, Deafened, Paralyzed or Poisoned. 1/day.</p>",
           "chat": ""
         },
         "source": {
@@ -1257,7 +1297,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
@@ -1340,7 +1390,7 @@
       "img": "icons/magic/defensive/shield-barrier-glowing-triangle-blue.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Bonus Action, 30 feet; 1 minute.</strong> Until the ward ends, a creature that targets the warded creature with an attack roll or damaging spell must first succeed on a DC 15 Wisdom saving throw or choose a new target. The ward ends if the protected creature attacks, casts a spell, or deals damage. Brother Anselm favors Edric or Mara. The use returns at dawn.</p>",
+          "value": "<p>Bonus action, 30 ft; 1 minute. A creature targeting the warded creature with an attack or damaging spell must succeed on a DC 15 Wisdom save or choose another target or lose that attack or spell. Does not protect against areas. Ends if warded creature attacks, deals damage, or casts a spell. 1/day. GM adjudicates.</p>",
           "chat": ""
         },
         "source": {
@@ -1385,7 +1435,17 @@
               "override": false
             },
             "consumption": {
-              "targets": [],
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "target": "",
+                  "value": "1",
+                  "scaling": {
+                    "mode": "",
+                    "formula": ""
+                  }
+                }
+              ],
               "scaling": {
                 "allowed": false,
                 "max": ""
