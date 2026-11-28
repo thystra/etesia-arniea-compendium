@@ -690,7 +690,38 @@
             }
           }
         },
-        "identifier": "toll-the-dead"
+        "identifier": "toll-the-dead",
+        "activation": {
+          "type": "action",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -712,7 +743,7 @@
       "img": "icons/magic/fire/flame-burning-hand-orange.webp",
       "system": {
         "description": {
-          "value": "<p>At will. A flame in the hand sheds light; hurl it with a +6 ranged spell attack within 60 ft for 2d8 fire damage. GM tracks light.</p>",
+          "value": "<p>At will. Bonus action, self; 10 minutes. Conjure a harmless flame in the hand, shedding bright light for 20 ft and dim light for a further 20 ft. The flame can be dismissed as a bonus action. While it persists, use an action to hurl fire at a target within 60 ft: +6 ranged spell attack, 2d8 fire damage on hit. GM tracks duration and light.</p>",
           "chat": ""
         },
         "source": {
@@ -744,6 +775,76 @@
           "somatic"
         ],
         "activities": {
+          "0a17000400f0006b": {
+            "_id": "0a17000400f0006b",
+            "type": "utility",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "condition": "",
+              "override": true
+            },
+            "consumption": {
+              "targets": [],
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              },
+              "spellSlot": false
+            },
+            "description": {
+              "chatFlavor": "Conjure Flame"
+            },
+            "duration": {
+              "concentration": false,
+              "value": "10",
+              "units": "minute",
+              "special": "",
+              "override": true
+            },
+            "effects": [],
+            "range": {
+              "value": null,
+              "units": "self",
+              "special": "",
+              "override": true
+            },
+            "target": {
+              "template": {
+                "count": "",
+                "contiguous": false,
+                "type": "",
+                "size": "",
+                "width": "",
+                "height": "",
+                "units": "ft"
+              },
+              "affects": {
+                "count": "1",
+                "type": "self",
+                "choice": false,
+                "special": ""
+              },
+              "prompt": true,
+              "override": true
+            },
+            "uses": {
+              "spent": 0,
+              "recovery": [],
+              "max": ""
+            },
+            "sort": 0,
+            "name": "Conjure Flame",
+            "img": "",
+            "appliedEffects": [],
+            "enchant": {},
+            "visibility": {
+              "level": {
+                "min": null,
+                "max": null
+              }
+            }
+          },
           "0a17000400f0006a": {
             "_id": "0a17000400f0006a",
             "type": "attack",
@@ -762,7 +863,7 @@
               "spellSlot": false
             },
             "description": {
-              "chatFlavor": "Produce Flame"
+              "chatFlavor": "Hurl Flame"
             },
             "duration": {
               "concentration": false,
@@ -790,7 +891,7 @@
               },
               "affects": {
                 "count": "1",
-                "type": "creature",
+                "type": "creatureOrObject",
                 "choice": false,
                 "special": ""
               },
@@ -803,7 +904,7 @@
               "max": ""
             },
             "sort": 0,
-            "name": "Produce Flame",
+            "name": "Hurl Flame",
             "img": "",
             "appliedEffects": [],
             "enchant": {},
@@ -852,7 +953,38 @@
             }
           }
         },
-        "identifier": "produce-flame"
+        "identifier": "produce-flame",
+        "activation": {
+          "type": "bonus",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute"
+        },
+        "range": {
+          "value": "",
+          "units": "self",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -978,7 +1110,38 @@
             }
           }
         },
-        "identifier": "guidance"
+        "identifier": "guidance",
+        "activation": {
+          "type": "action",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "range": {
+          "value": "",
+          "units": "touch",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -1034,8 +1197,7 @@
           "prepared": true
         },
         "properties": [
-          "vocal",
-          "somatic"
+          "vocal"
         ],
         "activities": {
           "0a17000400f0006a": {
@@ -1136,7 +1298,38 @@
             }
           }
         },
-        "identifier": "healing-word"
+        "identifier": "healing-word",
+        "activation": {
+          "type": "bonus",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -1294,7 +1487,38 @@
             }
           }
         },
-        "identifier": "cure-wounds"
+        "identifier": "cure-wounds",
+        "activation": {
+          "type": "action",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "range": {
+          "value": "",
+          "units": "touch",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -1454,7 +1678,38 @@
             }
           }
         },
-        "identifier": "entangle"
+        "identifier": "entangle",
+        "activation": {
+          "type": "action",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "range": {
+          "value": "90",
+          "units": "ft",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "cube",
+            "size": "20",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -1692,7 +1947,38 @@
             }
           }
         },
-        "identifier": "spike-growth"
+        "identifier": "spike-growth",
+        "activation": {
+          "type": "action",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute"
+        },
+        "range": {
+          "value": "150",
+          "units": "ft",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "sphere",
+            "size": "20",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
@@ -1833,7 +2119,38 @@
             }
           }
         },
-        "identifier": "lesser-restoration"
+        "identifier": "lesser-restoration",
+        "activation": {
+          "type": "bonus",
+          "condition": "",
+          "value": 1
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "range": {
+          "value": "",
+          "units": "touch",
+          "special": ""
+        },
+        "target": {
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft"
+          }
+        }
       },
       "effects": [],
       "flags": {
