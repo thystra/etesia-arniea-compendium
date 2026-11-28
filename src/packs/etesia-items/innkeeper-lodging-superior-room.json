@@ -1,0 +1,106 @@
+{
+  "_id": "fc64b4844229bcc4",
+  "name": "Superior Room",
+  "type": "consumable",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/posters/innkeeper-lodging-superior-room.svg",
+  "system": {
+    "description": {
+      "value": "<h2>Superior Room</h2><p><em>Room for you, your wife, your girlfriend, and your retinue.</em></p><p>One superior room for one night; spacious accommodation, fine bedding and seating for guests. Actual capacity is set by the innkeeper; discretion sold separately.</p><p><strong>Serving:</strong> One room-night. Base price is stored in the item price field; merchants set local adjustments. No automatic mechanical bonus, penalty, rest or spell effect.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Etesia Campaign",
+      "rules": "2024",
+      "revision": 2,
+      "license": "Homebrew - Personal Campaign",
+      "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 3,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "unidentified": {
+      "name": "",
+      "description": ""
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": "",
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": "",
+      "autoDestroy": true
+    },
+    "activities": {},
+    "identifier": "superior-room",
+    "container": null
+  },
+  "effects": [],
+  "flags": {
+    "etesia-arniea-compendium": {
+      "innkeeperFare": true,
+      "innTier": "gold",
+      "fareCategory": "lodging",
+      "menuCategory": "lodging",
+      "menuTier": null,
+      "mealPeriods": [],
+      "serving": "room-night",
+      "weightPolicy": "zero-for-merchant-use",
+      "priceSource": "lodging"
+    },
+    "item-piles": {
+      "item": {
+        "isService": true,
+        "cantBeSoldToMerchants": true,
+        "customCategory": "Lodging"
+      }
+    }
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!fc64b4844229bcc4"
+}

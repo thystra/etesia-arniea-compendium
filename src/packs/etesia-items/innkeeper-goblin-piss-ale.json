@@ -2,16 +2,16 @@
   "_id": "1c6adf4d2370c6df",
   "name": "Goblin Piss Ale",
   "type": "consumable",
-  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/goblin-piss-ale.webp",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/posters/innkeeper-goblin-piss-ale.svg",
   "system": {
     "description": {
-      "value": "<h2>Goblin Piss Ale</h2><p>A light, sharp ale with a sour bite and a remarkably loyal following. The name began as an insult; no goblins are involved. It is especially popular among orcs, caravan hands, soldiers, and adventurers, and even better inns often keep a keg.</p><p><strong>Typical inn tier:</strong> Bronze. <strong>Suggested price:</strong> 2 cp per serving.</p><p><strong>Merchant handling:</strong> This is a mundane one-serving Consumable. It has 0 configured weight for easy tavern purchasing and does not grant an automatic mechanical buff or penalty. Reduce quantity or remove the item when consumed.</p>",
+      "value": "<h2>Goblin Piss Ale</h2><p><em>Strong as a troll, nasty as hell!</em></p><p>A light, sharp ale with a sour bite and a remarkably loyal following; the infamous name began as an insult. No magical effects.</p><p><strong>Serving:</strong> One mug. Base price is stored in the item price field; merchants set local adjustments. No automatic mechanical bonus, penalty, rest or spell effect.</p>",
       "chat": ""
     },
     "source": {
       "custom": "Etesia Campaign",
       "rules": "2024",
-      "revision": 1,
+      "revision": 2,
       "license": "Homebrew - Personal Campaign",
       "book": ""
     },
@@ -21,7 +21,7 @@
       "units": "lb"
     },
     "price": {
-      "value": 2,
+      "value": 1,
       "denomination": "cp"
     },
     "rarity": "",
@@ -64,7 +64,8 @@
       "autoDestroy": true
     },
     "activities": {},
-    "identifier": "goblin-piss-ale"
+    "identifier": "goblin-piss-ale",
+    "container": null
   },
   "effects": [],
   "flags": {
@@ -72,8 +73,20 @@
       "innkeeperFare": true,
       "innTier": "bronze",
       "fareCategory": "ale",
+      "menuCategory": "ale",
+      "menuTier": null,
+      "mealPeriods": [],
       "serving": "single",
-      "weightPolicy": "zero-for-merchant-use"
+      "weightPolicy": "zero-for-merchant-use",
+      "priceSource": "menu",
+      "sourceName": "Goblin Piss"
+    },
+    "item-piles": {
+      "item": {
+        "isService": true,
+        "cantBeSoldToMerchants": true,
+        "customCategory": "Ales & Ciders"
+      }
     }
   },
   "sort": 200000,
@@ -86,7 +99,7 @@
     "systemId": "dnd5e",
     "systemVersion": "5.3.3",
     "createdTime": 1786226400000,
-    "modifiedTime": 1786226400000,
+    "modifiedTime": null,
     "lastModifiedBy": "innfarebuild",
     "exportSource": null
   },

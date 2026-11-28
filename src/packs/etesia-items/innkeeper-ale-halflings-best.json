@@ -1,0 +1,106 @@
+{
+  "_id": "98d7ce88624d14c8",
+  "name": "Halfling's Best",
+  "type": "consumable",
+  "img": "modules/etesia-arniea-compendium/assets/items/innkeeper-fare/posters/innkeeper-ale-halflings-best.svg",
+  "system": {
+    "description": {
+      "value": "<h2>Halfling's Best</h2><p><em>Small brewer. Big reputation.</em></p><p>A well-made malt ale.</p><p><strong>Serving:</strong> One mug. Base price is stored in the item price field; merchants set local adjustments. No automatic mechanical bonus, penalty, rest or spell effect.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Etesia Campaign",
+      "rules": "2024",
+      "revision": 2,
+      "license": "Homebrew - Personal Campaign",
+      "book": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 1,
+      "denomination": "sp"
+    },
+    "rarity": "",
+    "identified": true,
+    "unidentified": {
+      "name": "",
+      "description": ""
+    },
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "type": {
+      "value": "food",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": "",
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": "",
+      "autoDestroy": true
+    },
+    "activities": {},
+    "identifier": "halflings-best",
+    "container": null
+  },
+  "effects": [],
+  "flags": {
+    "etesia-arniea-compendium": {
+      "innkeeperFare": true,
+      "innTier": "silver",
+      "fareCategory": "ale",
+      "menuCategory": "ale",
+      "menuTier": null,
+      "mealPeriods": [],
+      "serving": "single",
+      "weightPolicy": "zero-for-merchant-use",
+      "priceSource": "menu"
+    },
+    "item-piles": {
+      "item": {
+        "isService": true,
+        "cantBeSoldToMerchants": true,
+        "customCategory": "Ales & Ciders"
+      }
+    }
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_key": "!items!98d7ce88624d14c8"
+}

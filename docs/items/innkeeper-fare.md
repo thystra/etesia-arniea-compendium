@@ -2,7 +2,9 @@
 
 <!-- docs/items/innkeeper-fare.md -->
 
-Module version: **0.1.6**
+Module version: **0.1.10**
+
+See [Expanded tavern catalog](expanded-tavern-catalog.md) for the current screenshot-based additions, lodging and merchant service defaults. This page retains the original inn-grade stocking guidance.
 
 ## Campaign convention
 
@@ -40,7 +42,7 @@ The zero-weight rule is intentional. These entries exist primarily so players ca
 | Wooden | Food | Stale Bread | 1 cp |
 | Wooden | Liquor | Harsh Spirits | 2 cp |
 | Wooden | Wine | Sour Red | 2 cp |
-| Bronze | Ale | Goblin Piss Ale | 2 cp |
+| Bronze | Ale | Goblin Piss Ale | 1 cp |
 | Bronze | Food | Cheese & Nuts | 3 cp |
 | Bronze | Food | Spiced Sausage | 3 cp |
 | Bronze | Food | Stew & Bread | 5 cp |

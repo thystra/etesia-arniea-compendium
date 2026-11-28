@@ -16,7 +16,47 @@
   "etesia-items": [
     [
       "Innkeeper Fare",
-      "^innkeeper-"
+      "^innkeeper-(?!breakfast-|lunch-|dinner-|nonalcoholic-|wine-|liquor-|ale-|cider-|lodging-|goblin-piss-ale$)"
+    ],
+    [
+      "Breakfast",
+      "^innkeeper-breakfast-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Lunch",
+      "^innkeeper-lunch-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Dinner",
+      "^innkeeper-dinner-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Non-Alcoholic Drinks",
+      "^innkeeper-nonalcoholic-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Wines & Mead",
+      "^innkeeper-wine-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Liquors",
+      "^innkeeper-liquor-",
+      "Innkeeper Fare"
+    ],
+    [
+      "Ales & Ciders",
+      "^innkeeper-(?:ale-|cider-|goblin-piss-ale$)",
+      "Innkeeper Fare"
+    ],
+    [
+      "Lodging",
+      "^innkeeper-lodging-",
+      "Innkeeper Fare"
     ],
     [
       "Resurrection Diamonds",

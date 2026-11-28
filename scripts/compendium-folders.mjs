@@ -35,9 +35,19 @@ export function planFolders(root, manifest) {
     const pack = manifest.packs.find(p=>p.name===packName);
     if (!pack || !collection[pack.type]) throw new Error("Unknown folder pack: "+packName);
     const dir = path.join(root,"src","packs",packName);
-    const folders = groups.map(([name,pattern],i)=>{
+    const folderNames = new Set(groups.map(([name])=>name));
+    if (folderNames.size !== groups.length) throw new Error("Duplicate folder name in "+packName);
+    const parentByName = new Map(groups.map(([name,,parent])=>[name,parent??null]));
+    for (const [name,parent] of parentByName) {
+      let cursor=parent, depth=1; const seen=new Set([name]);
+      while(cursor) {
+        if(!folderNames.has(cursor)||seen.has(cursor)||++depth>3) throw new Error("Invalid folder parent or depth: "+packName+"/"+name);
+        seen.add(cursor); cursor=parentByName.get(cursor);
+      }
+    }
+    const folders = groups.map(([name,pattern,parent],i)=>{
       const id=folderId(packName,name);
-      return {id,pattern:new RegExp(pattern),doc:{_id:id,_key:"!folders!"+id,name,type:pack.type,folder:null,sorting:"a",sort:(i+1)*100000,color:null,description:"",flags:{}}};
+      return {id,pattern:new RegExp(pattern),doc:{_id:id,_key:"!folders!"+id,name,type:pack.type,folder:parent?folderId(packName,parent):null,sorting:"a",sort:(i+1)*100000,color:null,description:"",flags:{}}};
     });
     if(new Set(folders.map(f=>f.id)).size!==folders.length) throw new Error("Duplicate folder ID in "+packName);
     const ids = new Set(folders.map(f=>f.id)), assignments=new Map(), used=new Set();
