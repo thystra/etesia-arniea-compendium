@@ -57,6 +57,18 @@ if (missingImages.length) {
 }
 console.log(`Validated ${checkedImages} module-local image references.`);
 
+// Generated poster SVGs must escape ampersands in text and attributes.
+// This is a targeted entity check, not a general-purpose XML parser.
+const posterDir = path.join(root, "assets", "items", "innkeeper-fare", "posters");
+const rawAmpersand = /&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/;
+const posters = fs.readdirSync(posterDir).filter(file => file.endsWith(".svg")).sort();
+for (const file of posters) {
+  const svg = fs.readFileSync(path.join(posterDir, file), "utf8");
+  if (rawAmpersand.test(svg)) throw new Error(`Unescaped ampersand in poster SVG: ${file}`);
+}
+console.log(`Checked ${posters.length} poster SVGs for unescaped ampersands.`);
+
+
 console.log(`Validated ${manifest.packs.length} packs and ${ids.size} top-level documents.`);
 
 const folderPlans = planFolders(root, manifest);
