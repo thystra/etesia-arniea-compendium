@@ -2,7 +2,7 @@
   "_id": "0a17000100000000",
   "name": "Elsbeth Rann",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/elsbeth-rann.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/elsbeth-rann.webp",
   "system": {
     "abilities": {
       "str": {
@@ -178,7 +178,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/elsbeth-rann.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/elsbeth-rann.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

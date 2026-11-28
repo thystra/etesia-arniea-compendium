@@ -2,7 +2,7 @@
   "_id": "0a17000800000000",
   "name": "Aldric Venn",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/aldric-venn.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/aldric-venn.webp",
   "system": {
     "abilities": {
       "str": {
@@ -170,7 +170,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/aldric-venn.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/aldric-venn.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

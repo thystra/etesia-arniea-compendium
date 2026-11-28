@@ -2,7 +2,7 @@
   "_id": "0a17000300000000",
   "name": "Kharvek Stonehand",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/kharvek-stonehand.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/kharvek-stonehand.webp",
   "system": {
     "abilities": {
       "str": {
@@ -162,7 +162,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/kharvek-stonehand.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/kharvek-stonehand.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

@@ -2,7 +2,7 @@
   "_id": "0a17000600000000",
   "name": "Rennik Blackwell",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/rennik-blackwell.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/rennik-blackwell.webp",
   "system": {
     "abilities": {
       "str": {
@@ -171,7 +171,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/rennik-blackwell.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/rennik-blackwell.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

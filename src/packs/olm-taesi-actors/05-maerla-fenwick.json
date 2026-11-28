@@ -2,7 +2,7 @@
   "_id": "0a17000500000000",
   "name": "Maerla Fenwick",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/maerla-fenwick.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/maerla-fenwick.webp",
   "system": {
     "abilities": {
       "str": {
@@ -170,7 +170,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/maerla-fenwick.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/maerla-fenwick.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

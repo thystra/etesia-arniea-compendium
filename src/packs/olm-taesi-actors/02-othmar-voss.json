@@ -2,7 +2,7 @@
   "_id": "0a17000200000000",
   "name": "Othmar Voss",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/othmar-voss.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/othmar-voss.webp",
   "system": {
     "abilities": {
       "str": {
@@ -170,7 +170,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/othmar-voss.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/othmar-voss.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

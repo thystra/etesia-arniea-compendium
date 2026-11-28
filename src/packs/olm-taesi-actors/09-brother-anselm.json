@@ -2,7 +2,7 @@
   "_id": "0a17000900000000",
   "name": "Brother Anselm",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/brother-anselm.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/brother-anselm.webp",
   "system": {
     "abilities": {
       "str": {
@@ -170,7 +170,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/brother-anselm.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/brother-anselm.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,

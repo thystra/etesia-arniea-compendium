@@ -2,7 +2,7 @@
   "_id": "0a17000a00000000",
   "name": "Krazhek Ironjaw",
   "type": "npc",
-  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/krazhek-ironjaw.svg",
+  "img": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/krazhek-ironjaw.webp",
   "system": {
     "abilities": {
       "str": {
@@ -179,7 +179,7 @@
     "appendNumber": false,
     "prependAdjective": false,
     "texture": {
-      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/krazhek-ironjaw.svg",
+      "src": "modules/etesia-arniea-compendium/assets/actors/olm-taesi/krazhek-ironjaw.webp",
       "scaleX": 1,
       "scaleY": 1,
       "offsetX": 0,
